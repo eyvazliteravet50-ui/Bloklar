@@ -1,0 +1,6 @@
+{
+  "name": "BlokLab — Tərpənən və Tərpənməz Bloklar",
+  "description": "Tərpənən və tərpənməz bloklarda yükün çəkisi, qüvvə, sürət, təcil və hündürlük əlaqələrini öyrədən interaktiv fizika oyunu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
